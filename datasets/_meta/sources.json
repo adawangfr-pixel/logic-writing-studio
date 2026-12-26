@@ -1,0 +1,163 @@
+{
+ "files": [
+  {
+   "file": "source/datasets.xlsx",
+   "sha256": "c6a1b5426cefe85e97944d56757b3a77d24afed4fed0d1ebabc1374fb35eec7d"
+  },
+  {
+   "file": "source/demo1.xlsx",
+   "sha256": "f3f0afa8cfb5a270408950851267cc25e3a201b10858f47ea04ff4d2cfcef337"
+  }
+ ],
+ "sheets": [
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "symbols",
+   "file": "datasets/logic/symbols.json",
+   "records": 39
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "relations",
+   "file": "datasets/logic/relations.json",
+   "records": 10
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "patterns",
+   "file": "datasets/logic/patterns.json",
+   "records": 30
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "topics",
+   "file": "datasets/writing/topics.json",
+   "records": 98
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "vocabulary",
+   "file": "datasets/expression/vocabulary.json",
+   "records": 41
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "sentences",
+   "file": "datasets/sentence/sentences.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "graphs_S",
+   "file": "datasets/sentence/graphs.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "passages",
+   "file": "datasets/reading/passages.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "graphs_R",
+   "file": "datasets/reading/graphs.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "questions",
+   "file": "datasets/reading/questions.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "outlines",
+   "file": "datasets/writing/outlines.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "graphs_W",
+   "file": "datasets/writing/graphs.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "connectors",
+   "file": "datasets/expression/connectors.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "templates",
+   "file": "datasets/expression/templates.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "essays",
+   "file": "datasets/expression/essays.json",
+   "records": 1,
+   "note": "one example record"
+  },
+  {
+   "workbook": "demo1.xlsx",
+   "sheet": "whole_page",
+   "file": "datasets/reading/articles.json",
+   "records": 36,
+   "note": "3 articles"
+  },
+  {
+   "workbook": "datasets.xlsx",
+   "sheet": "recap",
+   "file": null,
+   "records": 0,
+   "note": "three planning images, no cell data; used for the folder layout"
+  },
+  {
+   "workbook": "demo1.xlsx",
+   "sheet": "1_index",
+   "file": null,
+   "records": 0,
+   "note": "empty in the workbook"
+  },
+  {
+   "workbook": "demo1.xlsx",
+   "sheet": "2_3_article",
+   "file": null,
+   "records": 0,
+   "note": "empty in the workbook"
+  },
+  {
+   "workbook": "demo1.xlsx",
+   "sheet": "4_flashcard",
+   "file": null,
+   "records": 0,
+   "note": "empty in the workbook"
+  },
+  {
+   "workbook": "demo1.xlsx",
+   "sheet": "5_logic",
+   "file": null,
+   "records": 0,
+   "note": "empty in the workbook"
+  },
+  {
+   "workbook": "demo1.xlsx",
+   "sheet": "6_corpus",
+   "file": null,
+   "records": 0,
+   "note": "empty in the workbook"
+  }
+ ]
+}

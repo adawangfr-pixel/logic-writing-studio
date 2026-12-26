@@ -1,0 +1,8 @@
+[
+ {"id": "W001", "title": "Education and knowledge", "source": "datasets.xlsx / graphs_W W001",
+  "graph_topic_id": "W001", "prompt": null, "word_target": null, "time_minutes": null,
+  "_note": "The workbook gives the graph for W001 but no prompt text. Add it here, or type it in the app."},
+ {"id": "AGRI", "title": "Agricultural economics", "source": "demo1.xlsx / whole_page",
+  "article_id": "agriculture", "prompt": null, "word_target": null, "time_minutes": null,
+  "_note": "Uses the lesson article as reading material. No writing prompt exists in the workbook."}
+]

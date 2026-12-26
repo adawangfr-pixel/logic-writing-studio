@@ -1,0 +1,44 @@
+{
+ "_notice": "ILLUSTRATIVE DATA. These learners, attempts, drafts, observations and feedback were invented to demonstrate the interface. They describe no real person and are not teaching content from the workbooks.",
+ "students": [
+  {"id": "sample-a", "label": "Sample learner A", "illustrative": true, "note": "Illustrates a learner who reads logic well and is learning to support a claim.",
+   "attempts": [
+    {"exercise_id": "layer-1/symbol-question/S01", "layer": 1, "title": "Thinking question for Person", "correctness": true, "attempt_number": 1, "created_at": "2026-12-14T09:02:00Z"},
+    {"exercise_id": "layer-1/symbol-question/S17", "layer": 1, "title": "Thinking question for Factor", "correctness": true, "attempt_number": 1, "created_at": "2026-12-14T09:04:00Z"},
+    {"exercise_id": "layer-1/symbol-icon/S34", "layer": 1, "title": "Icon for Goal", "correctness": false, "attempt_number": 1, "created_at": "2026-12-14T09:05:00Z"},
+    {"exercise_id": "layer-1/symbol-icon/S34", "layer": 1, "title": "Icon for Goal", "correctness": true, "attempt_number": 2, "created_at": "2026-12-14T09:06:00Z"},
+    {"exercise_id": "layer-2/word-relation/V38", "layer": 2, "title": "Relation of “refutes”", "correctness": true, "attempt_number": 1, "created_at": "2026-12-15T10:11:00Z"},
+    {"exercise_id": "agriculture/row-relation/11", "layer": 2, "title": "Relation in row 11", "correctness": true, "attempt_number": 1, "created_at": "2026-12-16T18:20:00Z"},
+    {"exercise_id": "agriculture/row-pattern/5", "layer": 3, "title": "Pattern of row 5", "correctness": true, "attempt_number": 1, "created_at": "2026-12-16T18:22:00Z"},
+    {"exercise_id": "agriculture/row-pattern/12", "layer": 3, "title": "Pattern of row 12", "correctness": false, "attempt_number": 1, "created_at": "2026-12-16T18:25:00Z"},
+    {"exercise_id": "agriculture/row-order/6", "layer": 3, "title": "Build the logic of row 6", "correctness": true, "attempt_number": 1, "created_at": "2026-12-16T18:27:00Z"},
+    {"exercise_id": "layer-4/connector-order/C001", "layer": 4, "title": "Connector levels for Cause", "correctness": false, "attempt_number": 1, "created_at": "2026-12-17T08:40:00Z"},
+    {"exercise_id": "layer-4/connector-order/C001", "layer": 4, "title": "Connector levels for Cause", "correctness": true, "attempt_number": 2, "created_at": "2026-12-17T08:42:00Z"}],
+   "applications": [],
+   "versions": [
+    {"id": "sa1", "task_id": "AGRI", "version": 1, "created_at": "2026-12-18T19:05:00Z", "plan": {"claim": "Small-scale farmers need support to adopt precision farming", "reasons": [{"text": "The technology requires significant investment", "evidence": ""}], "conclusion": ""},
+     "draft": "Precision farming is good for farmers. Small-scale farmers need support to use it. The technology is expensive."},
+    {"id": "sa2", "task_id": "AGRI", "version": 2, "created_at": "2026-12-19T19:40:00Z", "plan": {"claim": "Small-scale farmers need support to adopt precision farming", "reasons": [{"text": "The technology requires significant investment", "evidence": "Satellite imagery improves crop yields but costs money first"}], "conclusion": ""},
+     "draft": "Small-scale farmers need support to adopt precision farming. The technology requires significant investment because satellite imagery costs money first, although it improves crop yields later. Without support, only large farms can benefit."}],
+   "observations": [{"layer": 1, "text": "Confuses the Goal and Effect icons at first, then corrects independently."}, {"layer": 3, "text": "Recognises Means–End reliably; Prediction is not yet secure."}, {"layer": 5, "text": "Version 2 states the claim first and links the reason to evidence."}],
+   "feedback": [{"text": "Your second version makes the claim much easier to find. Next, add one more reason and show how it connects to the first.", "created_at": "2026-12-20T08:15:00Z"}]},
+  {"id": "sample-b", "label": "Sample learner B", "illustrative": true, "note": "Illustrates a learner with good vocabulary who mixes up related relations.",
+   "attempts": [
+    {"exercise_id": "layer-1/symbol-question/S12", "layer": 1, "title": "Thinking question for Method", "correctness": true, "attempt_number": 1, "created_at": "2026-12-15T12:00:00Z"},
+    {"exercise_id": "layer-2/word-relation/V31", "layer": 2, "title": "Relation of “achieves”", "correctness": false, "attempt_number": 1, "created_at": "2026-12-15T12:06:00Z"},
+    {"exercise_id": "layer-2/word-relation/V31", "layer": 2, "title": "Relation of “achieves”", "correctness": true, "attempt_number": 2, "created_at": "2026-12-15T12:07:00Z"},
+    {"exercise_id": "layer-2/word-relation/V13", "layer": 2, "title": "Relation of “illustrates”", "correctness": false, "attempt_number": 1, "created_at": "2026-12-15T12:09:00Z"},
+    {"exercise_id": "layer-4/word-meaning/V40", "layer": 4, "title": "Word for 质疑", "correctness": true, "attempt_number": 1, "created_at": "2026-12-16T12:30:00Z"},
+    {"exercise_id": "layer-4/word-meaning/V24", "layer": 4, "title": "Word for 由……组成", "correctness": true, "attempt_number": 1, "created_at": "2026-12-16T12:31:00Z"}],
+   "applications": [],
+   "versions": [{"id": "sb1", "task_id": "W001", "version": 1, "created_at": "2026-12-20T14:10:00Z", "plan": {"claim": "Education leads to useful knowledge", "reasons": [{"text": "Students practise explaining ideas", "evidence": "Class discussion"}], "conclusion": ""},
+     "draft": "Education leads to useful knowledge. In class discussion, students practise explaining their ideas, and this improves how they remember them."}],
+   "observations": [{"layer": 2, "text": "Reads Achieve as Cause when the result is positive."}, {"layer": 4, "text": "Knows the vocabulary; needs to match it to the right relation."}],
+   "feedback": []},
+  {"id": "sample-c", "label": "Sample learner C", "illustrative": true, "note": "Illustrates a learner who has just started.",
+   "attempts": [
+    {"exercise_id": "layer-1/symbol-question/S01", "layer": 1, "title": "Thinking question for Person", "correctness": true, "attempt_number": 1, "created_at": "2026-12-22T07:30:00Z"},
+    {"exercise_id": "layer-1/symbol-question/S07", "layer": 1, "title": "Thinking question for Theory", "correctness": false, "attempt_number": 1, "created_at": "2026-12-22T07:31:00Z"}],
+   "applications": [], "versions": [], "observations": [{"layer": 1, "text": "Separates things from ideas with some hesitation."}], "feedback": []}
+ ]
+}

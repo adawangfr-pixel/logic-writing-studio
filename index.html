@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logic &amp; Writing Studio</title>
+<meta name="claude:search" content="A logic-based academic writing demo for Chinese TOEFL candidates. Learners explore a system of geometric symbols and relations, decode an article sentence by sentence, build node-and-arrow logic maps, and plan, draft and revise writing. White Swiss-style pages with black, yellow, red, blue and green line symbols. Includes sample student and teacher views.">
+<link rel="stylesheet" href="app/styles/main.css">
+</head>
+<body>
+<a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Skip to content</a>
+<header><div class="head">
+  <a class="brand" href="#home">Logic &amp; Writing Studio</a>
+  <nav id="nav" aria-label="Main"></nav>
+  <div class="ctl"><div class="seg" id="mode" role="group" aria-label="Demo view"><button data-mode="student">Student demo</button><button data-mode="teacher">Teacher demo</button></div><button id="zh" class="btn" aria-label="Show Chinese">中文</button></div>
+</div></header>
+<main id="main" tabindex="-1"><p class="wrap page">Loading…</p></main>
+<footer><div class="wrap"><p><b>Logic &amp; Writing Studio</b><br>Think Clearly. Write Meaningfully.</p>
+<p>First demo. Sample learners and their results are invented. Your own work stays in this browser. Not affiliated with ETS, and nothing here is a TOEFL score.</p>
+<p><a href="#content-status">Content status</a><br><button class="link" id="resetBtn">Reset demo data</button></p></div></footer>
+<dialog id="reset"><form method="dialog"><h2>Reset demo data?</h2><p>This removes your attempts, saved maps, drafts, versions and feedback from this browser. The teaching content is not affected.</p><p class="row"><button class="btn solid" value="yes">Reset demo data</button><button class="btn" value="no">Keep it</button></p></form></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="app/main.js"></script>
+</body>
+</html>

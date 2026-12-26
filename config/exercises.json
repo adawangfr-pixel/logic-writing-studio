@@ -1,0 +1,44 @@
+{
+ "_note": "Chooses which workbook rows are used for practice. Answers are never typed here: they are read from /datasets. Add or remove lines freely.",
+ "layer-1": [
+  {"kind": "symbol-question", "id": "S01"}, {"kind": "symbol-question", "id": "S12"},
+  {"kind": "symbol-question", "id": "S17"}, {"kind": "symbol-question", "id": "S07"},
+  {"kind": "symbol-icon", "id": "S34", "options": ["S19", "S28", "S03"]},
+  {"kind": "symbol-icon", "id": "S28", "options": ["S30", "S31", "S26"]},
+  {"kind": "symbol-icon", "id": "S25", "options": ["S26", "S27", "S35"]}
+ ],
+ "layer-2": [
+  {"kind": "sentence-relation", "id": "ST001"},
+  {"kind": "word-relation", "id": "V38"}, {"kind": "word-relation", "id": "V31"},
+  {"kind": "word-relation", "id": "V23"}, {"kind": "word-relation", "id": "V13"},
+  {"kind": "word-relation", "id": "V35"},
+  {"kind": "draft-question", "id": "Q001"}
+ ],
+ "layer-3": [
+  {"kind": "structure-pattern", "id": "P006", "options": ["P002", "P005", "P009"]},
+  {"kind": "structure-pattern", "id": "P021", "options": ["P011", "P022", "P005"]},
+  {"kind": "structure-pattern", "id": "P019", "options": ["P002", "P005", "P026"]},
+  {"kind": "structure-pattern", "id": "P024", "options": ["P008", "P023", "P010"]},
+  {"kind": "order-pattern", "id": "P006"}, {"kind": "order-pattern", "id": "P003"}
+ ],
+ "layer-4": [
+  {"kind": "connector-order", "id": "C001"},
+  {"kind": "template-logic", "id": "T001", "options": ["R04", "R06", "R10"]},
+  {"kind": "word-meaning", "id": "V40", "options": ["V37", "V39", "V41"]},
+  {"kind": "word-meaning", "id": "V24", "options": ["V21", "V22", "V20"]},
+  {"kind": "word-meaning", "id": "V33", "options": ["V32", "V34", "V30"]}
+ ],
+ "agriculture": [
+  {"kind": "row-pattern", "row": 5}, {"kind": "row-pattern", "row": 8}, {"kind": "row-phrases", "row": 4},
+  {"kind": "row-relation", "row": 11}, {"kind": "row-pattern", "row": 12}, {"kind": "row-order", "row": 6},
+  {"kind": "row-relation", "row": 13}, {"kind": "row-phrases", "row": 16}, {"kind": "row-order", "row": 16}
+ ],
+ "music": [
+  {"kind": "row-pattern", "row": 20}, {"kind": "row-pattern", "row": 22}, {"kind": "row-pattern", "row": 23},
+  {"kind": "row-order", "row": 25}, {"kind": "row-pattern", "row": 27}
+ ],
+ "urbanization": [
+  {"kind": "row-pattern", "row": 33}, {"kind": "row-pattern", "row": 34}, {"kind": "row-pattern", "row": 37},
+  {"kind": "row-order", "row": 33}, {"kind": "row-pattern", "row": 39}
+ ]
+}

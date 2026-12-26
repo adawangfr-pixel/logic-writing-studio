@@ -1,0 +1,1399 @@
+[
+ {
+  "id": "agriculture",
+  "article_title": "Agricultural economics",
+  "_row": 3,
+  "sentences": [
+   {
+    "article": "Agricultural economics has undergone significant changes, driven by advancements in technology and shifts in consumer demand.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [
+     "○",
+     "◎"
+    ],
+    "relation_icon": [
+     "▶"
+    ],
+    "flashcard_topic": [
+     "Agricultural economics",
+     "advancements in technology",
+     "shifts in consumer demand"
+    ],
+    "flashcard_relation": [
+     "has undergone significant changes",
+     "driven by"
+    ],
+    "flashcard_connector": [],
+    "_row": 4,
+    "_inferred_highlights": [
+     {
+      "text": "Agricultural economics ",
+      "role": "topic"
+     },
+     {
+      "text": "has ",
+      "role": null
+     },
+     {
+      "text": "undergone significant changes",
+      "role": "relation"
+     },
+     {
+      "text": ", ",
+      "role": null
+     },
+     {
+      "text": "driven ",
+      "role": "relation"
+     },
+     {
+      "text": "by ",
+      "role": null
+     },
+     {
+      "text": "advancements in technology",
+      "role": "topic"
+     },
+     {
+      "text": " and ",
+      "role": null
+     },
+     {
+      "text": "shifts in consumer demand",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Precision farming utilizes satellite imagery to enhance crop yields by analyzing soil and weather conditions.",
+    "desc_pattern": "方法目的",
+    "desc_icon": "△ ⇢ △○",
+    "symbol_icon": [
+     "△",
+     "△○"
+    ],
+    "relation_icon": [
+     "⇢"
+    ],
+    "flashcard_topic": [
+     "Precision farming",
+     "crop yields",
+     "soil and weather conditions"
+    ],
+    "flashcard_relation": [
+     "utilizes",
+     "to enhance",
+     "by analyzing"
+    ],
+    "flashcard_connector": [],
+    "_row": 5,
+    "_inferred_highlights": [
+     {
+      "text": "Precision farming",
+      "role": "topic"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "utilizes",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "satellite imagery ",
+      "role": "topic"
+     },
+     {
+      "text": "to ",
+      "role": null
+     },
+     {
+      "text": "enhance",
+      "role": "relation"
+     },
+     {
+      "text": " crop yields ",
+      "role": "topic"
+     },
+     {
+      "text": "by analyzing ",
+      "role": null
+     },
+     {
+      "text": "soil and weather conditions",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "This allows farmers to make informed decisions about planting, watering, and harvesting, which in turn increase efficiency and reduce waste.",
+    "desc_pattern": "多结果",
+    "desc_icon": "○ ▶ ◎ + ◎",
+    "symbol_icon": [
+     "○",
+     "◎"
+    ],
+    "relation_icon": [
+     "▶"
+    ],
+    "flashcard_topic": [
+     "farmers",
+     "make informed decisions",
+     "planting, watering, and harvesting",
+     "increase efficiency",
+     "reduce waste"
+    ],
+    "flashcard_relation": [
+     "This allows",
+     "which in turn"
+    ],
+    "flashcard_connector": [],
+    "_row": 6,
+    "_inferred_highlights": [
+     {
+      "text": "This allows",
+      "role": "connector"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "farmers",
+      "role": "topic"
+     },
+     {
+      "text": " to ",
+      "role": null
+     },
+     {
+      "text": "make informed decisions about ",
+      "role": "relation"
+     },
+     {
+      "text": "planting, watering, and harvesting,",
+      "role": "topic"
+     },
+     {
+      "text": " which ",
+      "role": null
+     },
+     {
+      "text": "in turn",
+      "role": "relation"
+     },
+     {
+      "text": " increase ",
+      "role": null
+     },
+     {
+      "text": "efficiency",
+      "role": "topic"
+     },
+     {
+      "text": " and reduce ",
+      "role": null
+     },
+     {
+      "text": "waste",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Another development is the rise of organic farming, which responds to consumer preference for sustainable products.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [
+     "○",
+     "◎"
+    ],
+    "relation_icon": [
+     "▶"
+    ],
+    "flashcard_topic": [
+     "the rise of organic farming",
+     "consumer preference",
+     "sustainable products"
+    ],
+    "flashcard_relation": [],
+    "flashcard_connector": [
+     "Another development"
+    ],
+    "_row": 7,
+    "_inferred_highlights": [
+     {
+      "text": "Another",
+      "role": "connector"
+     },
+     {
+      "text": " development ",
+      "role": null
+     },
+     {
+      "text": "is the rise of",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "organic farming",
+      "role": "topic"
+     },
+     {
+      "text": ", which ",
+      "role": null
+     },
+     {
+      "text": "responds",
+      "role": "relation"
+     },
+     {
+      "text": " to ",
+      "role": null
+     },
+     {
+      "text": "consumer preference",
+      "role": "topic"
+     },
+     {
+      "text": " for ",
+      "role": null
+     },
+     {
+      "text": "sustainable products",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Organic farming avoids synthetic pesticides and fertilizers, focusing on crop rotation, composting, and biological pest control.",
+    "desc_pattern": "分类",
+    "desc_icon": "◇# ∞ ◇",
+    "symbol_icon": [
+     "◇#",
+     "◇"
+    ],
+    "relation_icon": [
+     "∞"
+    ],
+    "flashcard_topic": [
+     "synthetic pesticides",
+     "fertilizers",
+     "crop rotation, composting",
+     "biological pest control"
+    ],
+    "flashcard_relation": [
+     "avoids",
+     "focusing on"
+    ],
+    "flashcard_connector": [],
+    "_row": 8,
+    "_inferred_highlights": [
+     {
+      "text": "Organic farming",
+      "role": "topic"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "avoids",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "synthetic pesticides ",
+      "role": "topic"
+     },
+     {
+      "text": "and ",
+      "role": null
+     },
+     {
+      "text": "fertilizers",
+      "role": "topic"
+     },
+     {
+      "text": ", ",
+      "role": null
+     },
+     {
+      "text": "focusing on",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "crop rotation",
+      "role": "topic"
+     },
+     {
+      "text": ", ",
+      "role": null
+     },
+     {
+      "text": "composting",
+      "role": "topic"
+     },
+     {
+      "text": ", and ",
+      "role": null
+     },
+     {
+      "text": "biological pest control",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "This practice has environmental benefits and creates niche markets for farmers.",
+    "desc_pattern": "多结果",
+    "desc_icon": "○ ▶ ◎ + ◎",
+    "symbol_icon": [
+     "○",
+     "◎"
+    ],
+    "relation_icon": [
+     "▶"
+    ],
+    "flashcard_topic": [
+     "niche markets"
+    ],
+    "flashcard_relation": [
+     "has environmental benefits",
+     "creates"
+    ],
+    "flashcard_connector": [],
+    "_row": 9,
+    "_inferred_highlights": [
+     {
+      "text": "This practice has environmental ",
+      "role": null
+     },
+     {
+      "text": "benefits",
+      "role": "relation"
+     },
+     {
+      "text": " and ",
+      "role": null
+     },
+     {
+      "text": "creates",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "niche markets",
+      "role": "topic"
+     },
+     {
+      "text": " for farmers.",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Global trade also impacts agricultural economics.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [
+     "○",
+     "◎"
+    ],
+    "relation_icon": [
+     "▶"
+    ],
+    "flashcard_topic": [
+     "Global trade",
+     "agricultural economics"
+    ],
+    "flashcard_relation": [
+     "impacts"
+    ],
+    "flashcard_connector": [],
+    "_row": 10,
+    "_inferred_highlights": [
+     {
+      "text": "Global trade",
+      "role": "topic"
+     },
+     {
+      "text": " also ",
+      "role": null
+     },
+     {
+      "text": "impacts",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "agricultural economics",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Nations depend on importing and exporting food to meet domestic needs and take advantage of international prices.",
+    "desc_pattern": "方法目的",
+    "desc_icon": "△ ⇢ △○",
+    "symbol_icon": [
+     "△",
+     "△○"
+    ],
+    "relation_icon": [
+     "⇢"
+    ],
+    "flashcard_topic": [
+     "Nations",
+     "importing and exporting food",
+     "international prices"
+    ],
+    "flashcard_relation": [
+     "depend on",
+     "meet domestic needs",
+     "take advantage of"
+    ],
+    "flashcard_connector": [],
+    "_row": 11,
+    "_inferred_highlights": [
+     {
+      "text": "Nations",
+      "role": "topic"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "depend on",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "importing and exporting food",
+      "role": "topic"
+     },
+     {
+      "text": " to ",
+      "role": null
+     },
+     {
+      "text": "meet domestic needs",
+      "role": "relation"
+     },
+     {
+      "text": " and ",
+      "role": null
+     },
+     {
+      "text": "take advantage ",
+      "role": "relation"
+     },
+     {
+      "text": "of ",
+      "role": null
+     },
+     {
+      "text": "international prices",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "However, this interdependency can lead to economic vulnerability when global supply chains are disrupted by political instability or natural disasters.",
+    "desc_pattern": "趋势预测",
+    "desc_icon": "# ▶ #",
+    "symbol_icon": [
+     "#"
+    ],
+    "relation_icon": [
+     "▶"
+    ],
+    "flashcard_topic": [
+     "economic vulnerability",
+     "global supply chains"
+    ],
+    "flashcard_relation": [
+     "lead to",
+     "are disrupted by"
+    ],
+    "flashcard_connector": [
+     "However, this interdependency"
+    ],
+    "_row": 12,
+    "_inferred_highlights": [
+     {
+      "text": "However",
+      "role": "connector"
+     },
+     {
+      "text": ", this ",
+      "role": null
+     },
+     {
+      "text": "interdependency",
+      "role": "connector"
+     },
+     {
+      "text": " can ",
+      "role": null
+     },
+     {
+      "text": "lead to",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "economic vulnerability",
+      "role": "topic"
+     },
+     {
+      "text": " when ",
+      "role": null
+     },
+     {
+      "text": "global supply chains",
+      "role": "topic"
+     },
+     {
+      "text": " are ",
+      "role": null
+     },
+     {
+      "text": "disrupted b",
+      "role": "relation"
+     },
+     {
+      "text": "y ",
+      "role": null
+     },
+     {
+      "text": "political instability",
+      "role": "topic"
+     },
+     {
+      "text": " or ",
+      "role": null
+     },
+     {
+      "text": "natural disasters",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Innovations and global dynamics can also pose other challenges.",
+    "desc_pattern": "利弊分析",
+    "desc_icon": "△○ ↔ ??",
+    "symbol_icon": [
+     "△?",
+     "??"
+    ],
+    "relation_icon": [
+     "↔"
+    ],
+    "flashcard_topic": [
+     "Innovations",
+     "global dynamics"
+    ],
+    "flashcard_relation": [
+     "also pose other challenges"
+    ],
+    "flashcard_connector": [],
+    "_row": 13,
+    "_inferred_highlights": [
+     {
+      "text": "Innovations",
+      "role": "topic"
+     },
+     {
+      "text": " and ",
+      "role": null
+     },
+     {
+      "text": "global dynamics",
+      "role": "topic"
+     },
+     {
+      "text": " can also",
+      "role": null
+     },
+     {
+      "text": " ",
+      "role": "connector"
+     },
+     {
+      "text": "pose other challenges.",
+      "role": "connector"
+     }
+    ]
+   },
+   {
+    "article": "Precision farming requires significant investment in technology, which can be prohibitive for small-scale farmers.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [
+     "○",
+     "◎"
+    ],
+    "relation_icon": [
+     "▶"
+    ],
+    "flashcard_topic": [
+     "requires significant investment in technology",
+     "small-scale farmers"
+    ],
+    "flashcard_relation": [
+     "can be prohibitive for"
+    ],
+    "flashcard_connector": [],
+    "_row": 14,
+    "_inferred_highlights": [
+     {
+      "text": "Precision farming",
+      "role": "topic"
+     },
+     {
+      "text": " requires",
+      "role": "relation"
+     },
+     {
+      "text": " significant",
+      "role": null
+     },
+     {
+      "text": " investment",
+      "role": "topic"
+     },
+     {
+      "text": " in technology, ",
+      "role": null
+     },
+     {
+      "text": "which can be prohibitive for",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "small-scale farmers",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Organic farming often yields lower outputs than conventional methods, complicating the balance between sustainability and food security.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [
+     "○",
+     "◎"
+    ],
+    "relation_icon": [
+     "▶"
+    ],
+    "flashcard_topic": [
+     "yields lower outputs than conventional methods",
+     "the balance between sustainability and food security"
+    ],
+    "flashcard_relation": [
+     "complicating"
+    ],
+    "flashcard_connector": [],
+    "_row": 15,
+    "_inferred_highlights": [
+     {
+      "text": "Organic farming often ",
+      "role": null
+     },
+     {
+      "text": "yields",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "lower outputs ",
+      "role": "topic"
+     },
+     {
+      "text": "than ",
+      "role": null
+     },
+     {
+      "text": "conventional methods",
+      "role": "topic"
+     },
+     {
+      "text": ", ",
+      "role": null
+     },
+     {
+      "text": "complicating the balance between",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "sustainability",
+      "role": "topic"
+     },
+     {
+      "text": " and",
+      "role": null
+     },
+     {
+      "text": " food security",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Additionally, reliance on global trade exposes countries to fluctuations in international markets, necessitating robust economic policies to manage these risks.",
+    "desc_pattern": "深度分析",
+    "desc_icon": "?? ▶ ○ ↗ △?",
+    "symbol_icon": [
+     "??",
+     "○",
+     "△?"
+    ],
+    "relation_icon": [
+     "▶",
+     "↗"
+    ],
+    "flashcard_topic": [
+     "reliance on global trade",
+     "international markets",
+     "robust economic policies",
+     "manage these risks"
+    ],
+    "flashcard_relation": [
+     "exposes countries to fluctuations"
+    ],
+    "flashcard_connector": [
+     "Additionally"
+    ],
+    "_row": 16,
+    "_inferred_highlights": [
+     {
+      "text": "Additionally",
+      "role": "connector"
+     },
+     {
+      "text": ", ",
+      "role": null
+     },
+     {
+      "text": "reliance on global trade",
+      "role": "topic"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "exposes countries to ",
+      "role": "relation"
+     },
+     {
+      "text": "fluctuations",
+      "role": "topic"
+     },
+     {
+      "text": " in ",
+      "role": null
+     },
+     {
+      "text": "international markets",
+      "role": "topic"
+     },
+     {
+      "text": ", ",
+      "role": null
+     },
+     {
+      "text": "necessitating",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "robust economic policies",
+      "role": "topic"
+     },
+     {
+      "text": " to ",
+      "role": null
+     },
+     {
+      "text": "manage these risks.",
+      "role": "relation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "music",
+  "article_title": "The Power of Music",
+  "_row": 17,
+  "sentences": [
+   {
+    "article": "Music has the remarkable ability to influence our emotions, behavior, and physical health.",
+    "desc_pattern": "层级展开",
+    "desc_icon": "? ⇒ #◇+",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 18,
+    "_inferred_highlights": [
+     {
+      "text": "Music",
+      "role": "topic"
+     },
+     {
+      "text": " has the remarkable ability to influence",
+      "role": "relation"
+     },
+     {
+      "text": " our",
+      "role": null
+     },
+     {
+      "text": " emotions, behavior, and physical health.",
+      "role": "topic"
+     }
+    ]
+   },
+   {
+    "article": "Studies show that listening to music can reduce stress, alleviate pain, and improve cognitive function.",
+    "desc_pattern": "证据支持",
+    "desc_icon": "?+ ⇒ #○",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 19,
+    "_inferred_highlights": [
+     {
+      "text": "Studies ",
+      "role": "topic"
+     },
+     {
+      "text": "show that listening to music can ",
+      "role": null
+     },
+     {
+      "text": "reduce stress, alleviate pain, and improve cognitive function",
+      "role": "relation"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "It is no surprise that music therapy has become an integral part of treatment for various conditions.",
+    "desc_pattern": "证据推断",
+    "desc_icon": "#○ ⇒ ?◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 20,
+    "_inferred_highlights": [
+     {
+      "text": "It is no surprise that",
+      "role": null
+     },
+     {
+      "text": " music therapy",
+      "role": "topic"
+     },
+     {
+      "text": " has become an integral part of treatment for various conditions.",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Music affects the brain by triggering the release of neurotransmitters such as dopamine and serotonin, which are associated with pleasure and mood regulation.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 21,
+    "_inferred_highlights": [
+     {
+      "text": "Music affects the brain by ",
+      "role": null
+     },
+     {
+      "text": "triggering",
+      "role": "relation"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "the release of neurotransmitters ",
+      "role": "topic"
+     },
+     {
+      "text": "such as dopamine and serotonin, ",
+      "role": null
+     },
+     {
+      "text": "which are associated with ",
+      "role": "relation"
+     },
+     {
+      "text": "pleasure and mood regulation",
+      "role": "topic"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Fast-paced music can energize us, while slower tempos can calm us down.",
+    "desc_pattern": "对比",
+    "desc_icon": "◇ ↔ ◇",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 22,
+    "_inferred_highlights": [
+     {
+      "text": "Fast-paced music ",
+      "role": "topic"
+     },
+     {
+      "text": "can energize us, while ",
+      "role": null
+     },
+     {
+      "text": "slower tempos",
+      "role": "topic"
+     },
+     {
+      "text": " can calm us down.",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "This is why workout playlists often feature upbeat songs, while relaxation playlists include soothing melodies.",
+    "desc_pattern": "方法目的",
+    "desc_icon": "△ ⇢ △○",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 23,
+    "_inferred_highlights": [
+     {
+      "text": "This is why",
+      "role": "connector"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "workout playlists",
+      "role": "topic"
+     },
+     {
+      "text": " often feature upbeat songs, while ",
+      "role": null
+     },
+     {
+      "text": "relaxation playlists",
+      "role": "topic"
+     },
+     {
+      "text": " include soothing melodies.",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Beyond personal well-being, music also plays a crucial role in social interactions.",
+    "desc_pattern": "层级展开",
+    "desc_icon": "? ⇒ #◇+",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 24,
+    "_inferred_highlights": [
+     {
+      "text": "Beyond ",
+      "role": "connector"
+     },
+     {
+      "text": "personal well-being",
+      "role": "topic"
+     },
+     {
+      "text": ", music also plays a crucial role in ",
+      "role": null
+     },
+     {
+      "text": "social interactions.",
+      "role": "topic"
+     }
+    ]
+   },
+   {
+    "article": "It can strengthen bonds, create a sense of unity, and influence social movements.",
+    "desc_pattern": "多结果",
+    "desc_icon": "○ ▶ ◎ + ◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 25,
+    "_inferred_highlights": [
+     {
+      "text": "It can s",
+      "role": null
+     },
+     {
+      "text": "trengthen bonds, create a sense of unity, and influence social movements.",
+      "role": "relation"
+     }
+    ]
+   },
+   {
+    "article": "Chanting and singing have been used in protests and rallies to motivate and unify participants.",
+    "desc_pattern": "举例说明",
+    "desc_icon": "?+ ⇒ #□",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 26,
+    "_inferred_highlights": [
+     {
+      "text": "Chanting and singing",
+      "role": "topic"
+     },
+     {
+      "text": " ",
+      "role": null
+     },
+     {
+      "text": "have been used in ",
+      "role": "relation"
+     },
+     {
+      "text": "protests and rallies to ",
+      "role": null
+     },
+     {
+      "text": "motivate and unify participants.",
+      "role": "topic"
+     }
+    ]
+   },
+   {
+    "article": "Despite its benefits, not all music has a positive impact.",
+    "desc_pattern": "驳论",
+    "desc_icon": "?+ ⇄ ?−",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 27,
+    "_inferred_highlights": [
+     {
+      "text": "Despite its benefits",
+      "role": "connector"
+     },
+     {
+      "text": ", not all music has a positive impact.",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Loud and aggressive music can sometimes increase stress and anxiety levels.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 28,
+    "_inferred_highlights": [
+     {
+      "text": "Loud and aggressive music",
+      "role": "topic"
+     },
+     {
+      "text": " can sometimes ",
+      "role": null
+     },
+     {
+      "text": "increase stress and anxiety levels",
+      "role": "relation"
+     },
+     {
+      "text": ".",
+      "role": null
+     }
+    ]
+   },
+   {
+    "article": "Understanding the power of music and its effects can help us make informed choices about what we listen to and how we use it in our daily lives.",
+    "desc_pattern": "方法目的",
+    "desc_icon": "△ ⇢ △○",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 29,
+    "_inferred_highlights": [
+     {
+      "text": "Understanding the power of music and its effects can ",
+      "role": null
+     },
+     {
+      "text": "help us make informed choices",
+      "role": "relation"
+     },
+     {
+      "text": " about what we listen to and how we use it in our daily lives.",
+      "role": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "urbanization",
+  "article_title": "Urbanization in the Nineteenth Century",
+  "_row": 30,
+  "sentences": [
+   {
+    "article": "The nineteenth century witnessed a dramatic shift in population dynamics because of urbanization.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 31
+   },
+   {
+    "article": "Industrialization played a crucial role in this transformation, drawing people from rural areas to cities in search of employment and better living conditions.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 32
+   },
+   {
+    "article": "The proliferation of factories and the promise of higher wages attracted a diverse workforce, including women and children.",
+    "desc_pattern": "多原因",
+    "desc_icon": "○ + ○ ▶ ◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 33
+   },
+   {
+    "article": "Cities expanded rapidly, leading to overcrowded living conditions and inadequate infrastructure.",
+    "desc_pattern": "多结果",
+    "desc_icon": "○ ▶ ◎ + ◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 34
+   },
+   {
+    "article": "Housing was often substandard, and sanitation issues were prevalent.",
+    "desc_pattern": "层级展开",
+    "desc_icon": "? ⇒ #◇+",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 35
+   },
+   {
+    "article": "As a result, urban areas became hot spots for diseases such as cholera and tuberculosis.",
+    "desc_pattern": "因果分析",
+    "desc_icon": "○ ▶ ◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 36
+   },
+   {
+    "article": "Despite the challenges faced by urban planners and legislators, urbanization brought significant advancements in public transportation, communication, and commerce.",
+    "desc_pattern": "利弊分析",
+    "desc_icon": "△? ↔ ??",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 37
+   },
+   {
+    "article": "The influx of people into cities also led to major cultural shifts and the rise of new social classes.",
+    "desc_pattern": "多结果",
+    "desc_icon": "○ ▶ ◎ + ◎",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 38
+   },
+   {
+    "article": "A burgeoning middle class emerged, distinguished by its economic power and influence.",
+    "desc_pattern": "定义解释",
+    "desc_icon": "? ∼ ?",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 39
+   },
+   {
+    "article": "This class played a pivotal role in advocating for social reforms, including improved working conditions and public-health measures.",
+    "desc_pattern": "举例说明",
+    "desc_icon": "?+ ⇒ #□",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 40
+   },
+   {
+    "article": "While urbanization presented numerous obstacles, it undeniably laid the groundwork for modern society.",
+    "desc_pattern": "驳论",
+    "desc_icon": "?+ ⇄ ?−",
+    "symbol_icon": [],
+    "relation_icon": [],
+    "flashcard_topic": [],
+    "flashcard_relation": [],
+    "flashcard_connector": [],
+    "_row": 41
+   }
+  ]
+ }
+]

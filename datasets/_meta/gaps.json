@@ -1,0 +1,302 @@
+[
+ {
+  "sheet": "symbols",
+  "field": "desc_symbol",
+  "blank": 39,
+  "of": 39
+ },
+ {
+  "sheet": "symbols",
+  "field": "desc_thinking_process",
+  "blank": 8,
+  "of": 39
+ },
+ {
+  "sheet": "symbols",
+  "field": "example_sentence",
+  "blank": 39,
+  "of": 39
+ },
+ {
+  "sheet": "symbols",
+  "field": "reading_usage",
+  "blank": 39,
+  "of": 39
+ },
+ {
+  "sheet": "symbols",
+  "field": "writing_usage",
+  "blank": 39,
+  "of": 39
+ },
+ {
+  "sheet": "relations",
+  "field": "direction",
+  "blank": 10,
+  "of": 10
+ },
+ {
+  "sheet": "relations",
+  "field": "opposite",
+  "blank": 10,
+  "of": 10
+ },
+ {
+  "sheet": "relations",
+  "field": "example",
+  "blank": 10,
+  "of": 10
+ },
+ {
+  "sheet": "relations",
+  "field": "example_2",
+  "blank": 10,
+  "of": 10
+ },
+ {
+  "sheet": "relations",
+  "field": "example_3",
+  "blank": 10,
+  "of": 10
+ },
+ {
+  "sheet": "relations",
+  "field": "example_4",
+  "blank": 10,
+  "of": 10
+ },
+ {
+  "sheet": "topics",
+  "field": "beginner",
+  "blank": 98,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "intermediate",
+  "blank": 98,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "advanced",
+  "blank": 98,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "academic",
+  "blank": 98,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "icon_symbol",
+  "blank": 98,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "example_sentence",
+  "blank": 9,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "reading_usage",
+  "blank": 9,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "writing_usage",
+  "blank": 9,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "prompt",
+  "blank": 98,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "topic",
+  "blank": 98,
+  "of": 98
+ },
+ {
+  "sheet": "topics",
+  "field": "type",
+  "blank": 98,
+  "of": 98
+ },
+ {
+  "sheet": "vocabulary",
+  "field": "beginner",
+  "blank": 41,
+  "of": 41
+ },
+ {
+  "sheet": "vocabulary",
+  "field": "intermediate",
+  "blank": 41,
+  "of": 41
+ },
+ {
+  "sheet": "vocabulary",
+  "field": "advanced",
+  "blank": 41,
+  "of": 41
+ },
+ {
+  "sheet": "vocabulary",
+  "field": "academic",
+  "blank": 41,
+  "of": 41
+ },
+ {
+  "sheet": "vocabulary",
+  "field": "desc_pattern",
+  "blank": 41,
+  "of": 41
+ },
+ {
+  "sheet": "vocabulary",
+  "field": "example_topic",
+  "blank": 41,
+  "of": 41
+ },
+ {
+  "sheet": "vocabulary",
+  "field": "example",
+  "blank": 41,
+  "of": 41
+ },
+ {
+  "sheet": "vocabulary",
+  "field": "example_2",
+  "blank": 41,
+  "of": 41
+ },
+ {
+  "sheet": "vocabulary",
+  "field": "example_3",
+  "blank": 41,
+  "of": 41
+ },
+ {
+  "sheet": "passages",
+  "field": "paragraph",
+  "placeholder": "原文",
+  "of": 1
+ },
+ {
+  "sheet": "questions",
+  "field": "question",
+  "placeholder": "Why...?",
+  "of": 1
+ },
+ {
+  "sheet": "outlines",
+  "field": "introduction",
+  "placeholder": "......",
+  "of": 1
+ },
+ {
+  "sheet": "outlines",
+  "field": "body1",
+  "placeholder": "......",
+  "of": 1
+ },
+ {
+  "sheet": "outlines",
+  "field": "body2",
+  "placeholder": "......",
+  "of": 1
+ },
+ {
+  "sheet": "outlines",
+  "field": "conclusion",
+  "placeholder": "......",
+  "of": 1
+ },
+ {
+  "sheet": "essays",
+  "field": "essay",
+  "placeholder": "完整范文",
+  "of": 1
+ },
+ {
+  "sheet": "whole_page / Agricultural economics",
+  "field": "flashcard_relation",
+  "blank": 1,
+  "of": 13
+ },
+ {
+  "sheet": "whole_page / Agricultural economics",
+  "field": "flashcard_connector",
+  "blank": 10,
+  "of": 13
+ },
+ {
+  "sheet": "whole_page / The Power of Music",
+  "field": "symbol_icon",
+  "blank": 12,
+  "of": 12
+ },
+ {
+  "sheet": "whole_page / The Power of Music",
+  "field": "relation_icon",
+  "blank": 12,
+  "of": 12
+ },
+ {
+  "sheet": "whole_page / The Power of Music",
+  "field": "flashcard_topic",
+  "blank": 12,
+  "of": 12
+ },
+ {
+  "sheet": "whole_page / The Power of Music",
+  "field": "flashcard_relation",
+  "blank": 12,
+  "of": 12
+ },
+ {
+  "sheet": "whole_page / The Power of Music",
+  "field": "flashcard_connector",
+  "blank": 12,
+  "of": 12
+ },
+ {
+  "sheet": "whole_page / Urbanization in the Nineteenth Century",
+  "field": "symbol_icon",
+  "blank": 11,
+  "of": 11
+ },
+ {
+  "sheet": "whole_page / Urbanization in the Nineteenth Century",
+  "field": "relation_icon",
+  "blank": 11,
+  "of": 11
+ },
+ {
+  "sheet": "whole_page / Urbanization in the Nineteenth Century",
+  "field": "flashcard_topic",
+  "blank": 11,
+  "of": 11
+ },
+ {
+  "sheet": "whole_page / Urbanization in the Nineteenth Century",
+  "field": "flashcard_relation",
+  "blank": 11,
+  "of": 11
+ },
+ {
+  "sheet": "whole_page / Urbanization in the Nineteenth Century",
+  "field": "flashcard_connector",
+  "blank": 11,
+  "of": 11
+ }
+]

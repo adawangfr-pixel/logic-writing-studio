@@ -1,0 +1,13 @@
+[
+ {
+  "id": "E001",
+  "topic_id": "W001",
+  "level": "Academic",
+  "graph": "Education ↓ Knowledge",
+  "essay": "完整范文",
+  "word_count": 320,
+  "_placeholder_fields": [
+   "essay"
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+[
+ {
+  "sentence_id": "ST001",
+  "nodes": "Exercise, Health",
+  "edges": "Cause",
+  "graph_text": "Exercise ↓ Health",
+  "explanation": "Exercise 是原因"
+ }
+]

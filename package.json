@@ -1,0 +1,12 @@
+{
+    "name": "logic-writing-studio",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "start": "node tools/serve.mjs",
+        "import": "python3 tools/import_xlsx.py",
+        "build": "node tools/build_standalone.mjs",
+        "test": "python3 tests/test_app.py"
+    }
+}

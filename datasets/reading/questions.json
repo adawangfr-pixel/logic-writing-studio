@@ -1,0 +1,13 @@
+[
+ {
+  "question_id": "Q001",
+  "paragraph_id": "R001-P1",
+  "question": "Why...?",
+  "type": "Main Idea",
+  "answer": "Climate",
+  "graph_reference": "Cause",
+  "_placeholder_fields": [
+   "question"
+  ]
+ }
+]
